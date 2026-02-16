@@ -1,0 +1,37 @@
+body{
+ background-image: url("gods.webp") ;
+
+}
+label{
+
+    display: block;
+}
+
+.inlin-able{
+
+    display: inline;
+}
+
+input{
+
+     display: block;
+}
+.block-buttom{
+
+    display: block;
+}
+
+form{
+
+
+width: 300px;
+
+margin: right 0;
+padding-right: 10ps;
+background-color: #43319f;
+margin-inline:  20;
+padding-left:10;
+padding-left: 10px;
+border-radius: 10px;
+
+}
